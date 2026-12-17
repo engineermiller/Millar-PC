@@ -1,6 +1,6 @@
 # Millar PC BIOS
 
-**English** | [Русский](README_RU.md)
+**English** | [Русский](README - BIOS ru.md)
 
 A browser-based virtual PC firmware and hardware simulation. Millar PC provides a boot environment for operating systems written in OSBuilder, with device behavior defined by PCBuilder drivers.
 
